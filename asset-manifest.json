@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/springboard/static/css/main.34362a5c.css",
+    "main.js": "/springboard/static/js/main.7d855c80.js",
+    "static/js/453.37f3f815.chunk.js": "/springboard/static/js/453.37f3f815.chunk.js",
+    "static/media/settings.png": "/springboard/static/media/settings.aef6407e8a4320abf61f.png",
+    "static/media/settings-active.png": "/springboard/static/media/settings-active.686ce343dfda44cf1c39.png",
+    "static/media/save-active.png": "/springboard/static/media/save-active.8cec1f70ceb9f1157b6f.png",
+    "static/media/save.png": "/springboard/static/media/save.d7f6b94834bcb20e5a11.png",
+    "static/media/image-active.png": "/springboard/static/media/image-active.c6f3446d9a60e6b39f93.png",
+    "static/media/image.png": "/springboard/static/media/image.6ff345006b96d1dd1c45.png",
+    "static/media/draw-active.png": "/springboard/static/media/draw-active.ad7d281b1b70dabdaee4.png",
+    "static/media/draw.png": "/springboard/static/media/draw.e9a55fd641b2579781d9.png",
+    "static/media/eraser-active.png": "/springboard/static/media/eraser-active.f67304cb49e7c9771e6d.png",
+    "index.html": "/springboard/index.html",
+    "main.34362a5c.css.map": "/springboard/static/css/main.34362a5c.css.map",
+    "main.7d855c80.js.map": "/springboard/static/js/main.7d855c80.js.map",
+    "453.37f3f815.chunk.js.map": "/springboard/static/js/453.37f3f815.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.34362a5c.css",
+    "static/js/main.7d855c80.js"
+  ]
+}
